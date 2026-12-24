@@ -32,6 +32,8 @@
 
 # 🌟 My Featured Projects
 
+**JobHub** · [Live demo](https://jobhub-rahulsingh.onrender.com/) · [Source code](https://github.com/bhandarirahulsingh/Jobhub)
+
 **AlgoPilot** · [Live demo](https://algopilot-app-rahul.onrender.com/) · [Source code](https://github.com/bhandarirahulsingh/Algopilot)
 
 **ShopFlow** · [Live demo](https://shopflow-rahulsingh.onrender.com/) · [Source code](https://github.com/bhandarirahulsingh/Shopflow)
