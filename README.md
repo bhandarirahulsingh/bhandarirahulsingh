@@ -32,6 +32,9 @@
 
 # 🌟 My Featured Projects
 
+**ShopFlow** · [Live demo](https://shopflow-rahulsingh.onrender.com/) · [Source code](https://github.com/bhandarirahulsingh/Shopflow)
+
+
 ## 🥇 1. Text2Learn — AI-Powered Learning Platform
 
 > Transform any topic into a structured learning experience.
